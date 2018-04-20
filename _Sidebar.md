@@ -3,19 +3,8 @@
 
 ##### [首页](/andli0626/amwiki_test/wiki)
 
-##### 一.部门管理
-- **1.公司制度**
-    - [研发群绩效考核](/andli0626/amwiki_test/wiki/研发群绩效考核 "研发群绩效考核")
-    - [跨部门协作规范](/andli0626/amwiki_test/wiki/跨部门协作规范 "跨部门协作规范")
-- **2.工作规范**
-    - [月度浮动](/andli0626/amwiki_test/wiki/月度浮动 "月度浮动")
-    - [日志规范](/andli0626/amwiki_test/wiki/日志规范 "日志规范")
-- **3.团队建设**
-    - **新人培养指南**
-        - [amWiki轻文库简介](/andli0626/amwiki_test/wiki/amWiki轻文库简介 "amWiki轻文库简介")
-        - [amWiki功能导图](/andli0626/amwiki_test/wiki/amWiki功能导图 "amWiki功能导图")
-    - [新人导师周报制度](/andli0626/amwiki_test/wiki/新人导师周报制度 "新人导师周报制度")
-    - [新人导师帮带指南](/andli0626/amwiki_test/wiki/新人导师帮带指南 "新人导师帮带指南")
+##### 基本使用
+- [如何发布到github](/andli0626/amwiki_test/wiki/如何发布到github "如何发布到github")
 
 ##### 二.产品管理
 - [产品条线](/andli0626/amwiki_test/wiki/产品条线 "产品条线")
@@ -30,14 +19,14 @@
 
 ##### 四.技术研发
 - **1.技术类型**
-    - [研发群绩效考核](/andli0626/amwiki_test/wiki/研发群绩效考核%20 "研发群绩效考核")
-    - [跨部门协作规范](/andli0626/amwiki_test/wiki/跨部门协作规范%20 "跨部门协作规范")
+    - [研发群绩效考核](/andli0626/amwiki_test/wiki/研发群绩效考核 "研发群绩效考核")
+    - [跨部门协作规范](/andli0626/amwiki_test/wiki/跨部门协作规范 "跨部门协作规范")
 - **2.技术方案**
+    - [月度浮动](/andli0626/amwiki_test/wiki/月度浮动 "月度浮动")
+    - [日志规范](/andli0626/amwiki_test/wiki/日志规范 "日志规范")
+- **3.常用工具**
     - [月度浮动](/andli0626/amwiki_test/wiki/月度浮动%20 "月度浮动")
     - [日志规范](/andli0626/amwiki_test/wiki/日志规范%20 "日志规范")
-- **3.常用工具**
-    - [月度浮动](/andli0626/amwiki_test/wiki/月度浮动%20%20 "月度浮动")
-    - [日志规范](/andli0626/amwiki_test/wiki/日志规范%20%20 "日志规范")
 
 ##### 五.跨部门协作
 - [通用API接口文档示例](/andli0626/amwiki_test/wiki/通用API接口文档示例 "通用API接口文档示例")
